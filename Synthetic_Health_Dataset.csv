@@ -1,0 +1,501 @@
+record_id,age,weight,gender,region,smoking_status,exercise_frequency,bmi,blood_pressure,cholesterol_level,glucose_level,diabetes,hypertension,age_group,visit_date
+REC0001,56,60,Male,North,Former Smoker,Never,26.66,125.82,197.46,117.55,False,False,46-60,2023-12-02
+REC0002,69,83,Female,East,Former Smoker,Daily,36.54,109.55,179.83,98.45,False,False,60+,2023-06-11
+REC0003,46,49,Male,East,Smoker,Daily,16.17,132.65,223.49,116.36,False,False,46-60,2023-06-09
+REC0004,32,66,Male,East,Smoker,Rarely,24.36,127.43,156.81,100.15,False,False,26-35,2024-04-18
+REC0005,60,73,Male,West,Former Smoker,Rarely,26.67,120.58,144.79,89.06,False,False,46-60,2024-08-23
+REC0006,25,99,Female,South,Smoker,Never,33.24,122.31,248.31,126.47,True,False,18-25,2023-11-18
+REC0007,38,47,Male,South,Non-Smoker,Weekly,18.91,150.63,175.88,105.05,False,True,36-45,2023-01-12
+REC0008,56,56,Male,East,Non-Smoker,Daily,22.3,134.13,222.38,116.31,False,False,46-60,2024-02-28
+REC0009,36,70,Male,South,Smoker,Never,24.4,152.99,167.44,103.94,False,True,36-45,2023-03-14
+REC0010,40,60,Female,South,Former Smoker,Daily,18.48,127.98,221.25,87.84,False,False,36-45,2024-08-10
+REC0011,28,95,Female,West,Smoker,Daily,31.1,97.92,250.51,140.21,True,False,26-35,2023-07-20
+REC0012,28,81,Female,North,Smoker,Weekly,30.9,116.07,184.19,108.87,False,False,26-35,2024-06-05
+REC0013,41,66,Female,East,Former Smoker,Weekly,23.6,94.5,142.0,91.12,False,False,36-45,2024-05-19
+REC0014,53,73,Female,East,Former Smoker,Never,29.68,127.92,250.66,131.96,True,False,46-60,2024-11-18
+REC0015,57,58,Male,West,Non-Smoker,Weekly,24.78,131.18,227.79,66.98,False,False,46-60,2023-02-08
+REC0016,41,72,Female,West,Former Smoker,Weekly,21.9,106.71,185.79,155.91,True,False,36-45,2023-03-01
+REC0017,20,49,Female,South,Non-Smoker,Never,18.99,110.17,193.46,95.52,False,False,18-25,2024-07-31
+REC0018,39,91,Female,East,Former Smoker,Weekly,36.87,122.23,166.68,68.3,False,False,36-45,2023-11-17
+REC0019,19,93,Male,North,Smoker,Rarely,29.46,102.03,242.61,147.65,True,False,18-25,2024-03-10
+REC0020,41,74,Female,West,Non-Smoker,Daily,24.24,100.9,183.96,88.42,False,False,36-45,2024-09-27
+REC0021,61,90,Female,North,Non-Smoker,Daily,29.28,138.58,157.44,106.08,False,False,60+,2024-11-06
+REC0022,47,96,Male,North,Non-Smoker,Daily,37.9,121.72,206.41,117.94,False,False,46-60,2024-02-12
+REC0023,55,49,Female,East,Smoker,Daily,19.31,111.63,174.2,129.6,True,False,46-60,2024-01-21
+REC0024,19,56,Male,East,Smoker,Never,22.2,94.62,169.1,107.49,False,False,18-25,2024-11-01
+REC0025,38,60,Male,West,Smoker,Daily,24.36,132.79,187.1,83.82,False,False,36-45,2024-07-22
+REC0026,50,70,Male,East,Smoker,Daily,22.54,109.73,202.59,105.47,False,False,46-60,2023-03-19
+REC0027,29,70,Male,East,Smoker,Daily,20.69,147.91,158.57,89.52,False,True,26-35,2023-07-13
+REC0028,39,92,Male,East,Non-Smoker,Daily,28.72,132.89,241.55,106.23,False,False,36-45,2023-10-12
+REC0029,61,65,Female,North,Smoker,Rarely,19.69,107.88,220.31,140.7,True,False,60+,2024-06-10
+REC0030,42,83,Male,West,Non-Smoker,Daily,30.05,109.27,189.04,118.9,False,False,36-45,2024-06-07
+REC0031,66,80,Male,South,Smoker,Rarely,25.78,145.83,172.9,105.17,False,True,60+,2024-09-04
+REC0032,44,77,Female,North,Former Smoker,Never,28.57,118.74,197.32,118.46,False,False,36-45,2023-06-05
+REC0033,59,74,Male,East,Non-Smoker,Weekly,25.3,112.3,226.98,120.25,False,False,46-60,2023-12-06
+REC0034,45,81,Female,North,Former Smoker,Daily,28.27,120.42,222.34,73.05,False,False,36-45,2023-05-05
+REC0035,33,67,Female,East,Non-Smoker,Weekly,27.16,112.23,231.76,101.04,False,False,26-35,2023-10-07
+REC0036,32,54,Female,East,Former Smoker,Weekly,19.72,123.62,185.59,164.06,True,False,26-35,2024-09-13
+REC0037,64,98,Male,North,Smoker,Never,27.57,118.86,112.25,130.32,True,False,60+,2024-10-19
+REC0038,68,49,Male,West,Smoker,Weekly,19.15,133.13,237.43,87.41,False,False,60+,2024-12-28
+REC0039,61,80,Male,East,Smoker,Rarely,33.15,114.17,194.98,84.92,False,False,60+,2024-11-04
+REC0040,69,78,Female,West,Non-Smoker,Weekly,28.05,106.73,219.98,84.09,False,False,60+,2023-05-08
+REC0041,20,96,Male,South,Former Smoker,Weekly,29.11,114.77,250.08,121.66,False,False,18-25,2023-11-10
+REC0042,54,75,Male,East,Smoker,Weekly,24.98,114.67,273.03,140.19,True,False,46-60,2023-11-28
+REC0043,68,54,Male,West,Former Smoker,Daily,17.19,118.84,180.51,114.55,False,False,60+,2023-05-30
+REC0044,24,63,Female,West,Former Smoker,Daily,25.37,129.52,204.02,103.93,False,False,18-25,2024-03-29
+REC0045,38,76,Female,South,Smoker,Rarely,24.89,128.7,241.01,88.9,False,False,36-45,2023-02-05
+REC0046,26,45,Male,West,Smoker,Rarely,16.95,137.99,174.67,108.23,False,False,26-35,2024-11-15
+REC0047,56,49,Male,West,Former Smoker,Daily,14.57,107.83,182.54,79.5,False,False,46-60,2024-02-24
+REC0048,35,89,Male,South,Smoker,Rarely,29.0,125.83,182.36,51.61,False,False,26-35,2023-01-22
+REC0049,21,48,Male,East,Smoker,Daily,19.24,130.91,199.16,140.92,True,False,18-25,2023-07-25
+REC0050,42,60,Female,West,Smoker,Never,25.77,109.89,193.4,74.85,False,False,36-45,2024-09-30
+REC0051,31,68,Female,West,Non-Smoker,Weekly,29.55,116.89,182.19,91.88,False,False,26-35,2023-12-22
+REC0052,67,60,Female,West,Former Smoker,Weekly,22.08,93.75,171.03,116.41,False,False,60+,2024-03-15
+REC0053,26,99,Female,North,Former Smoker,Rarely,38.37,133.6,224.36,135.86,True,False,26-35,2024-12-29
+REC0054,43,46,Male,South,Non-Smoker,Daily,14.88,116.77,240.13,106.43,False,False,36-45,2023-04-06
+REC0055,19,93,Male,North,Former Smoker,Daily,32.19,132.1,244.48,70.16,False,False,18-25,2023-06-13
+REC0056,37,72,Male,South,Smoker,Rarely,27.9,123.09,185.57,92.47,False,False,36-45,2023-05-28
+REC0057,45,76,Female,East,Former Smoker,Daily,31.24,117.22,225.61,83.04,False,False,36-45,2024-06-13
+REC0058,64,71,Male,East,Smoker,Never,29.52,96.11,207.09,99.04,False,False,60+,2023-10-21
+REC0059,24,64,Female,West,Non-Smoker,Weekly,18.78,98.78,182.88,130.8,True,False,18-25,2023-07-14
+REC0060,61,68,Female,South,Smoker,Rarely,26.65,81.1,222.03,36.57,False,False,60+,2024-10-24
+REC0061,25,56,Male,East,Former Smoker,Rarely,18.06,111.56,181.5,89.72,False,False,18-25,2024-04-24
+REC0062,64,94,Male,South,Former Smoker,Daily,28.25,154.17,188.71,87.9,False,True,60+,2023-05-03
+REC0063,52,79,Male,East,Former Smoker,Rarely,25.93,100.68,158.7,68.58,False,False,46-60,2024-02-04
+REC0064,31,77,Female,North,Non-Smoker,Never,22.65,80.53,186.07,114.64,False,False,26-35,2024-11-29
+REC0065,34,77,Male,East,Non-Smoker,Daily,28.05,134.44,207.62,64.63,False,False,26-35,2024-03-27
+REC0066,53,95,Female,North,Former Smoker,Daily,26.81,155.46,247.07,67.5,False,True,46-60,2024-10-22
+REC0067,67,87,Male,East,Smoker,Daily,36.06,124.47,189.4,121.28,False,False,60+,2023-04-14
+REC0068,57,81,Female,West,Non-Smoker,Daily,34.12,124.33,168.85,137.51,True,False,46-60,2024-04-06
+REC0069,21,56,Female,North,Former Smoker,Never,18.01,115.35,244.92,98.1,False,False,18-25,2024-12-18
+REC0070,19,47,Male,East,Former Smoker,Daily,13.34,93.09,184.86,69.57,False,False,18-25,2024-12-10
+REC0071,23,45,Female,West,Non-Smoker,Rarely,13.53,98.24,147.55,82.36,False,False,18-25,2024-01-31
+REC0072,59,77,Female,North,Non-Smoker,Never,32.87,115.25,203.99,125.2,False,False,46-60,2023-12-03
+REC0073,21,84,Male,West,Non-Smoker,Weekly,32.34,112.37,190.26,102.91,False,False,18-25,2024-08-21
+REC0074,46,54,Female,South,Smoker,Weekly,15.41,118.27,269.01,97.47,False,False,46-60,2023-05-22
+REC0075,35,87,Male,South,Smoker,Rarely,33.93,132.44,214.26,107.83,False,False,26-35,2023-11-13
+REC0076,43,88,Female,North,Former Smoker,Rarely,26.79,111.27,195.61,99.06,False,False,36-45,2024-12-11
+REC0077,61,73,Male,East,Non-Smoker,Never,21.8,132.75,172.27,138.64,True,False,60+,2024-07-11
+REC0078,51,57,Male,North,Smoker,Weekly,19.77,111.37,209.91,81.27,False,False,46-60,2024-06-10
+REC0079,27,56,Female,West,Non-Smoker,Weekly,20.46,135.57,243.7,78.4,False,False,26-35,2024-07-09
+REC0080,53,75,Female,East,Former Smoker,Weekly,26.57,121.3,209.35,65.41,False,False,46-60,2024-02-05
+REC0081,31,90,Female,South,Smoker,Weekly,35.56,113.46,174.58,86.5,False,False,26-35,2024-11-11
+REC0082,48,46,Female,East,Smoker,Weekly,13.36,121.04,216.16,72.7,False,False,46-60,2023-11-06
+REC0083,65,95,Female,South,Smoker,Daily,33.65,115.6,198.54,105.45,False,False,60+,2024-05-09
+REC0084,32,94,Male,East,Former Smoker,Rarely,27.38,121.7,213.46,100.52,False,False,26-35,2024-07-09
+REC0085,25,79,Female,East,Non-Smoker,Daily,33.21,131.37,189.36,73.02,False,False,18-25,2024-09-01
+REC0086,31,67,Male,East,Smoker,Weekly,18.65,118.69,188.65,114.73,False,False,26-35,2023-04-19
+REC0087,40,61,Male,West,Former Smoker,Never,21.68,114.46,187.47,137.92,True,False,36-45,2024-01-07
+REC0088,57,70,Female,West,Non-Smoker,Never,30.33,103.15,228.27,108.95,False,False,46-60,2024-09-07
+REC0089,38,52,Male,North,Former Smoker,Weekly,22.65,128.69,188.95,36.41,False,False,36-45,2023-07-25
+REC0090,33,73,Male,North,Non-Smoker,Weekly,22.57,125.22,186.21,149.68,True,False,26-35,2023-02-12
+REC0091,62,70,Male,South,Former Smoker,Never,22.51,102.27,171.74,118.67,False,False,60+,2023-09-02
+REC0092,35,54,Male,West,Non-Smoker,Daily,16.29,132.53,213.62,148.91,True,False,26-35,2023-10-14
+REC0093,64,70,Female,South,Smoker,Daily,29.43,102.03,209.35,127.27,True,False,60+,2023-12-21
+REC0094,41,78,Male,North,Non-Smoker,Weekly,34.02,135.44,186.54,132.26,True,False,36-45,2024-04-20
+REC0095,43,95,Female,South,Former Smoker,Daily,32.74,130.32,178.72,105.13,False,False,36-45,2023-03-24
+REC0096,42,85,Female,North,Former Smoker,Never,31.03,126.29,256.29,93.44,False,False,36-45,2023-04-20
+REC0097,62,51,Male,West,Non-Smoker,Daily,17.97,114.35,143.59,109.34,False,False,60+,2023-07-09
+REC0098,58,48,Female,East,Smoker,Weekly,13.34,128.64,214.8,82.28,False,False,46-60,2023-09-08
+REC0099,46,97,Female,West,Smoker,Never,27.2,136.15,238.74,110.85,False,False,46-60,2024-12-24
+REC0100,32,94,Female,South,Non-Smoker,Daily,26.68,128.89,98.4,34.33,False,False,26-35,2023-10-18
+REC0101,62,89,Male,South,Non-Smoker,Rarely,27.06,109.95,223.82,101.07,False,False,60+,2024-10-06
+REC0102,18,55,Female,West,Former Smoker,Never,20.4,124.01,193.39,133.62,True,False,nan,2023-07-20
+REC0103,42,73,Female,West,Smoker,Never,26.34,136.98,207.68,102.36,False,False,36-45,2023-11-22
+REC0104,24,80,Female,North,Non-Smoker,Rarely,27.05,152.99,190.3,143.19,True,True,18-25,2024-05-25
+REC0105,26,69,Male,South,Smoker,Rarely,20.55,116.92,232.26,93.41,False,False,26-35,2024-02-13
+REC0106,41,65,Female,South,Non-Smoker,Never,27.86,132.87,210.89,125.07,False,False,36-45,2024-08-29
+REC0107,18,80,Male,West,Non-Smoker,Rarely,28.69,137.02,203.95,78.04,False,False,nan,2024-05-22
+REC0108,61,54,Male,East,Smoker,Weekly,22.98,107.81,173.03,124.05,False,False,60+,2024-12-31
+REC0109,25,81,Male,South,Non-Smoker,Weekly,27.84,146.73,256.47,105.81,False,True,18-25,2024-08-23
+REC0110,41,53,Male,East,Non-Smoker,Weekly,15.33,104.02,200.3,94.51,False,False,36-45,2023-03-13
+REC0111,28,68,Male,West,Former Smoker,Never,20.69,132.13,268.69,35.65,False,False,26-35,2023-09-04
+REC0112,68,79,Male,West,Non-Smoker,Rarely,31.2,124.58,257.83,93.64,False,False,60+,2024-10-02
+REC0113,34,93,Female,North,Non-Smoker,Rarely,26.02,120.83,146.65,105.34,False,False,26-35,2024-12-24
+REC0114,25,79,Male,South,Non-Smoker,Daily,25.3,158.2,180.35,120.72,False,True,18-25,2024-08-30
+REC0115,52,92,Female,East,Former Smoker,Daily,40.66,115.48,168.89,139.02,True,False,46-60,2024-08-09
+REC0116,52,80,Female,North,Smoker,Rarely,31.17,115.24,198.55,150.88,True,False,46-60,2024-07-19
+REC0117,50,62,Male,South,Former Smoker,Rarely,24.09,139.97,205.61,131.16,True,False,46-60,2023-12-10
+REC0118,22,93,Female,North,Former Smoker,Rarely,39.85,131.43,206.9,85.95,False,False,18-25,2023-02-23
+REC0119,59,83,Female,West,Smoker,Never,23.39,139.23,231.62,92.38,False,False,46-60,2024-12-30
+REC0120,56,76,Female,South,Former Smoker,Rarely,26.57,121.75,244.81,118.47,False,False,46-60,2024-06-11
+REC0121,58,68,Female,North,Smoker,Daily,19.69,124.75,229.02,112.99,False,False,46-60,2024-09-02
+REC0122,45,67,Male,North,Former Smoker,Never,25.25,148.51,183.17,140.71,True,True,36-45,2024-06-15
+REC0123,24,76,Female,East,Smoker,Rarely,31.63,107.46,176.54,161.98,True,False,18-25,2024-07-11
+REC0124,26,81,Male,North,Non-Smoker,Daily,28.37,118.46,200.08,156.68,True,False,26-35,2023-07-12
+REC0125,25,56,Female,South,Former Smoker,Never,23.44,131.97,212.78,137.35,True,False,18-25,2023-02-27
+REC0126,29,93,Female,South,Former Smoker,Rarely,32.39,117.06,194.5,113.2,False,False,26-35,2024-03-12
+REC0127,51,99,Male,East,Former Smoker,Rarely,28.37,111.45,159.64,133.73,True,False,46-60,2023-04-21
+REC0128,50,57,Female,South,Former Smoker,Rarely,19.53,129.28,220.46,141.54,True,False,46-60,2023-05-09
+REC0129,65,67,Female,West,Non-Smoker,Never,21.96,140.04,188.23,96.32,False,True,60+,2024-12-06
+REC0130,40,69,Female,South,Former Smoker,Daily,28.26,117.89,187.32,86.68,False,False,36-45,2023-11-22
+REC0131,41,79,Male,South,Non-Smoker,Daily,34.31,117.47,198.36,80.81,False,False,36-45,2023-01-08
+REC0132,54,85,Female,North,Non-Smoker,Weekly,35.64,110.28,192.8,78.09,False,False,46-60,2023-01-29
+REC0133,52,74,Male,North,Non-Smoker,Rarely,24.46,115.56,189.0,65.45,False,False,46-60,2023-04-22
+REC0134,61,61,Female,South,Non-Smoker,Weekly,25.79,136.25,161.6,106.25,False,False,60+,2024-11-03
+REC0135,57,93,Male,East,Smoker,Weekly,34.14,121.22,196.63,75.01,False,False,46-60,2023-05-11
+REC0136,39,64,Male,North,Smoker,Daily,21.63,107.93,221.09,80.41,False,False,36-45,2023-07-07
+REC0137,44,92,Female,East,Former Smoker,Never,33.57,123.94,207.94,117.53,False,False,36-45,2024-11-05
+REC0138,52,69,Female,South,Smoker,Never,28.16,135.77,228.44,104.54,False,False,46-60,2024-12-09
+REC0139,18,66,Male,South,Smoker,Daily,25.48,111.57,178.14,110.74,False,False,nan,2024-04-19
+REC0140,52,57,Male,West,Former Smoker,Never,16.28,100.07,161.66,134.13,True,False,46-60,2023-12-30
+REC0141,54,63,Female,North,Former Smoker,Weekly,20.1,152.86,192.62,121.61,False,True,46-60,2023-07-23
+REC0142,64,93,Male,South,Former Smoker,Rarely,32.24,99.32,181.57,137.97,True,False,60+,2023-07-31
+REC0143,31,80,Female,West,Smoker,Daily,35.32,114.61,184.69,102.0,False,False,26-35,2024-09-12
+REC0144,20,56,Female,North,Smoker,Rarely,15.56,123.48,206.35,140.29,True,False,18-25,2023-10-03
+REC0145,18,85,Female,South,Former Smoker,Never,27.17,115.91,184.91,108.99,False,False,nan,2023-03-14
+REC0146,22,63,Female,South,Non-Smoker,Rarely,23.81,118.88,162.5,104.22,False,False,18-25,2024-11-09
+REC0147,43,56,Male,North,Former Smoker,Never,16.33,128.65,183.23,136.54,True,False,36-45,2023-08-31
+REC0148,31,53,Female,North,Non-Smoker,Never,20.62,84.12,210.2,78.2,False,False,26-35,2023-04-12
+REC0149,56,51,Male,North,Non-Smoker,Weekly,17.29,101.0,220.14,150.59,True,False,46-60,2024-11-15
+REC0150,44,72,Female,South,Former Smoker,Never,23.39,120.66,219.84,92.95,False,False,36-45,2023-06-20
+REC0151,26,58,Male,South,Former Smoker,Weekly,22.99,113.94,212.73,69.55,False,False,26-35,2024-10-14
+REC0152,32,75,Female,West,Former Smoker,Weekly,20.97,121.94,194.96,116.34,False,False,26-35,2023-07-07
+REC0153,32,96,Male,East,Smoker,Weekly,29.65,123.41,212.15,90.57,False,False,26-35,2024-03-16
+REC0154,43,63,Male,North,Non-Smoker,Daily,21.22,88.26,198.73,150.65,True,False,36-45,2023-03-27
+REC0155,59,91,Female,South,Smoker,Daily,36.81,139.1,203.39,89.18,False,False,46-60,2024-04-20
+REC0156,30,60,Female,South,Smoker,Never,25.92,112.53,171.82,107.86,False,False,26-35,2023-02-21
+REC0157,68,97,Female,North,Former Smoker,Weekly,36.6,107.02,201.32,64.36,False,False,60+,2023-04-21
+REC0158,49,49,Female,East,Smoker,Daily,15.1,123.13,211.36,120.32,False,False,46-60,2023-02-12
+REC0159,56,79,Male,North,Former Smoker,Weekly,30.56,121.61,210.23,80.57,False,False,46-60,2023-07-30
+REC0160,66,56,Female,East,Non-Smoker,Rarely,19.02,137.95,161.37,117.33,False,False,60+,2023-07-19
+REC0161,69,69,Male,South,Former Smoker,Rarely,21.51,124.08,202.89,89.29,False,False,60+,2024-09-18
+REC0162,49,96,Male,East,Smoker,Rarely,40.31,137.37,156.68,48.83,False,False,46-60,2023-01-26
+REC0163,21,65,Female,West,Smoker,Never,20.65,105.93,205.21,103.28,False,False,18-25,2023-10-26
+REC0164,47,80,Male,South,Former Smoker,Weekly,33.88,122.13,178.96,102.16,False,False,46-60,2023-03-18
+REC0165,54,97,Male,West,Former Smoker,Rarely,27.27,103.28,251.17,122.03,False,False,46-60,2023-05-17
+REC0166,40,67,Male,North,Smoker,Daily,23.31,121.47,203.58,138.9,True,False,36-45,2023-01-20
+REC0167,56,60,Male,North,Non-Smoker,Rarely,24.65,118.29,224.03,147.81,True,False,46-60,2024-03-15
+REC0168,62,83,Female,North,Non-Smoker,Rarely,30.97,117.64,263.33,121.6,False,False,60+,2023-07-30
+REC0169,32,89,Female,East,Former Smoker,Rarely,32.09,117.77,175.48,106.97,False,False,26-35,2024-07-04
+REC0170,60,97,Female,South,Non-Smoker,Never,29.83,131.05,213.07,64.32,False,False,46-60,2024-03-10
+REC0171,46,86,Female,North,Smoker,Daily,26.62,95.89,164.42,105.05,False,False,46-60,2023-07-26
+REC0172,53,83,Male,North,Former Smoker,Weekly,27.26,106.5,210.35,105.37,False,False,46-60,2024-03-14
+REC0173,30,58,Male,South,Smoker,Daily,24.38,119.39,252.97,95.03,False,False,26-35,2024-10-27
+REC0174,49,75,Female,North,Smoker,Weekly,30.79,102.32,181.16,115.82,False,False,46-60,2023-02-11
+REC0175,24,49,Female,West,Non-Smoker,Never,20.73,120.69,173.42,128.05,True,False,18-25,2024-02-15
+REC0176,68,79,Female,South,Former Smoker,Never,26.37,119.24,197.26,79.54,False,False,60+,2024-06-06
+REC0177,39,67,Male,South,Former Smoker,Never,19.56,98.94,261.37,79.15,False,False,36-45,2024-09-01
+REC0178,45,73,Female,South,Non-Smoker,Never,26.07,98.2,223.13,96.52,False,False,36-45,2024-03-02
+REC0179,19,87,Female,West,Smoker,Weekly,35.55,80.64,172.85,84.62,False,False,18-25,2023-10-02
+REC0180,59,55,Female,South,Smoker,Rarely,18.52,101.69,243.65,58.97,False,False,46-60,2024-03-23
+REC0181,62,62,Male,West,Smoker,Weekly,18.62,120.21,150.35,75.09,False,False,60+,2024-01-04
+REC0182,23,91,Male,South,Smoker,Daily,28.19,122.34,264.1,69.19,False,False,18-25,2023-08-08
+REC0183,45,56,Male,East,Former Smoker,Never,16.32,123.03,225.69,130.21,True,False,36-45,2024-07-30
+REC0184,45,53,Male,North,Former Smoker,Never,20.42,108.33,252.91,142.57,True,False,36-45,2023-08-20
+REC0185,61,54,Male,East,Non-Smoker,Daily,21.7,119.73,150.57,72.61,False,False,60+,2023-11-24
+REC0186,61,88,Male,North,Non-Smoker,Weekly,25.66,125.96,205.08,113.65,False,False,60+,2024-03-18
+REC0187,37,61,Male,West,Former Smoker,Rarely,19.63,100.98,195.98,121.84,False,False,36-45,2023-02-21
+REC0188,47,82,Male,East,Former Smoker,Rarely,31.08,121.85,169.79,62.69,False,False,46-60,2024-01-11
+REC0189,28,51,Female,South,Smoker,Daily,15.79,129.85,161.12,104.02,False,False,26-35,2023-09-20
+REC0190,45,90,Female,North,Smoker,Rarely,26.99,112.64,215.21,163.34,True,False,36-45,2023-09-24
+REC0191,42,57,Male,North,Non-Smoker,Weekly,18.7,135.93,217.93,116.93,False,False,36-45,2023-12-25
+REC0192,56,84,Male,East,Former Smoker,Weekly,26.66,112.99,239.0,93.87,False,False,46-60,2023-11-13
+REC0193,50,86,Female,West,Non-Smoker,Daily,31.58,107.1,184.9,86.0,False,False,46-60,2023-11-20
+REC0194,18,53,Male,East,Former Smoker,Weekly,18.01,128.35,195.75,49.44,False,False,nan,2024-10-27
+REC0195,44,94,Male,West,Smoker,Never,32.16,150.5,158.53,111.76,False,True,36-45,2024-10-13
+REC0196,69,71,Male,West,Non-Smoker,Daily,20.99,121.28,246.22,148.7,True,False,60+,2024-07-16
+REC0197,30,46,Female,North,Non-Smoker,Weekly,13.65,129.52,202.09,79.66,False,False,26-35,2024-09-20
+REC0198,58,49,Female,East,Former Smoker,Daily,14.58,112.37,221.68,51.61,False,False,46-60,2024-02-25
+REC0199,20,73,Female,East,Smoker,Rarely,32.25,101.38,222.74,83.39,False,False,18-25,2023-02-15
+REC0200,56,81,Female,West,Non-Smoker,Weekly,25.01,122.49,243.77,122.04,False,False,46-60,2024-08-22
+REC0201,23,82,Female,East,Smoker,Never,25.21,124.87,175.06,89.29,False,False,18-25,2024-12-20
+REC0202,25,63,Male,South,Non-Smoker,Weekly,20.08,114.63,220.93,79.49,False,False,18-25,2023-09-26
+REC0203,44,52,Female,South,Smoker,Daily,16.0,129.47,199.25,100.48,False,False,36-45,2024-08-23
+REC0204,26,92,Male,East,Former Smoker,Daily,27.27,110.19,263.17,105.74,False,False,26-35,2024-01-16
+REC0205,54,89,Male,East,Non-Smoker,Weekly,31.23,106.47,174.97,65.29,False,False,46-60,2023-04-28
+REC0206,50,45,Female,West,Non-Smoker,Never,15.56,135.91,235.14,94.57,False,False,46-60,2024-07-19
+REC0207,68,66,Female,South,Smoker,Never,27.48,135.98,210.51,87.57,False,False,60+,2023-04-26
+REC0208,59,96,Male,South,Smoker,Never,35.08,110.48,208.94,83.98,False,False,46-60,2024-09-21
+REC0209,61,61,Male,North,Non-Smoker,Daily,19.75,145.78,201.62,74.57,False,True,60+,2023-09-17
+REC0210,41,51,Male,West,Former Smoker,Weekly,15.53,115.69,240.4,123.53,False,False,36-45,2023-03-16
+REC0211,32,69,Female,North,Smoker,Rarely,27.4,121.27,207.92,83.89,False,False,26-35,2024-04-24
+REC0212,49,89,Female,South,Smoker,Daily,36.8,118.73,154.27,50.13,False,False,46-60,2023-11-01
+REC0213,49,48,Female,West,Smoker,Never,15.4,127.86,236.59,106.61,False,False,46-60,2023-01-07
+REC0214,41,80,Female,East,Non-Smoker,Weekly,35.52,124.07,231.09,118.13,False,False,36-45,2024-01-01
+REC0215,58,50,Female,West,Non-Smoker,Never,20.25,123.87,217.61,80.1,False,False,46-60,2024-09-25
+REC0216,69,75,Male,East,Non-Smoker,Rarely,32.82,104.71,166.15,86.01,False,False,60+,2024-06-06
+REC0217,66,63,Female,East,Non-Smoker,Never,25.66,94.67,170.81,83.77,False,False,60+,2023-12-14
+REC0218,66,88,Male,West,Former Smoker,Never,35.59,137.13,143.68,91.33,False,False,60+,2024-03-13
+REC0219,69,98,Male,East,Former Smoker,Rarely,35.78,111.82,213.81,127.67,True,False,60+,2023-08-03
+REC0220,29,83,Male,North,Non-Smoker,Weekly,30.09,119.26,159.51,97.15,False,False,26-35,2024-03-04
+REC0221,56,71,Female,South,Former Smoker,Daily,20.75,124.9,148.44,120.99,False,False,46-60,2024-05-12
+REC0222,19,54,Female,East,Smoker,Weekly,18.6,144.44,238.25,75.78,False,True,18-25,2024-06-23
+REC0223,20,70,Female,North,Smoker,Rarely,21.86,122.42,223.05,90.41,False,False,18-25,2024-01-02
+REC0224,66,63,Male,East,Smoker,Never,26.51,114.08,190.0,123.85,False,False,60+,2023-11-09
+REC0225,54,83,Male,South,Non-Smoker,Weekly,32.82,112.15,195.98,79.86,False,False,46-60,2024-06-21
+REC0226,66,47,Male,North,Smoker,Daily,14.81,119.44,127.78,125.3,False,False,60+,2023-02-23
+REC0227,34,89,Male,South,Former Smoker,Rarely,38.46,106.36,227.5,84.29,False,False,26-35,2024-06-24
+REC0228,66,57,Male,South,Non-Smoker,Weekly,19.85,120.43,179.22,91.96,False,False,60+,2024-04-11
+REC0229,19,94,Male,North,Former Smoker,Daily,31.06,119.22,209.91,141.75,True,False,18-25,2023-06-13
+REC0230,19,72,Female,North,Smoker,Rarely,23.76,144.62,125.34,89.1,False,True,18-25,2023-11-30
+REC0231,45,64,Female,North,Smoker,Daily,28.1,118.75,229.33,103.63,False,False,36-45,2024-06-30
+REC0232,40,72,Female,West,Smoker,Rarely,27.14,91.13,177.41,115.41,False,False,36-45,2023-12-14
+REC0233,54,52,Female,North,Non-Smoker,Never,16.89,160.1,158.72,105.66,False,True,46-60,2023-09-30
+REC0234,49,85,Male,North,Former Smoker,Weekly,34.95,134.35,189.81,106.38,False,False,46-60,2024-12-20
+REC0235,50,83,Male,North,Non-Smoker,Daily,26.25,151.24,182.11,98.59,False,True,46-60,2024-02-18
+REC0236,18,45,Female,North,Non-Smoker,Rarely,13.91,102.64,232.23,67.44,False,False,nan,2024-05-14
+REC0237,36,47,Male,East,Smoker,Daily,13.12,116.67,187.39,108.71,False,False,36-45,2023-04-03
+REC0238,19,57,Female,West,Non-Smoker,Daily,22.72,130.12,240.88,81.69,False,False,18-25,2024-11-15
+REC0239,61,72,Female,South,Non-Smoker,Weekly,21.5,128.05,209.9,119.39,False,False,60+,2023-03-20
+REC0240,43,93,Female,North,Smoker,Never,31.87,124.6,226.83,134.3,True,False,36-45,2024-09-13
+REC0241,49,69,Male,East,Non-Smoker,Daily,25.36,87.01,199.94,54.86,False,False,46-60,2023-08-05
+REC0242,23,77,Female,East,Smoker,Rarely,32.09,94.31,238.16,134.35,True,False,18-25,2023-12-24
+REC0243,49,82,Female,East,Smoker,Rarely,25.47,142.76,165.39,89.72,False,True,46-60,2024-09-09
+REC0244,21,97,Female,South,Smoker,Never,38.16,145.43,203.41,96.73,False,True,18-25,2024-05-21
+REC0245,28,50,Male,North,Smoker,Rarely,18.4,118.4,188.11,77.19,False,False,26-35,2024-07-12
+REC0246,34,88,Male,West,Non-Smoker,Never,37.84,140.86,241.9,104.71,False,True,26-35,2023-06-30
+REC0247,55,89,Female,West,Smoker,Rarely,26.85,104.65,244.97,101.67,False,False,46-60,2024-07-29
+REC0248,41,76,Male,East,Smoker,Weekly,23.28,108.08,200.01,126.92,True,False,36-45,2023-09-03
+REC0249,22,89,Male,South,Non-Smoker,Daily,27.67,103.47,161.25,81.47,False,False,18-25,2023-09-01
+REC0250,69,91,Male,South,Non-Smoker,Weekly,34.68,107.25,212.81,141.52,True,False,60+,2024-05-20
+REC0251,51,65,Male,South,Former Smoker,Daily,26.39,130.84,150.06,116.62,False,False,46-60,2024-02-26
+REC0252,23,60,Male,West,Non-Smoker,Daily,19.48,107.06,248.78,102.27,False,False,18-25,2023-11-16
+REC0253,39,98,Male,East,Non-Smoker,Daily,33.97,153.6,185.8,95.48,False,True,36-45,2023-03-28
+REC0254,28,65,Male,North,Former Smoker,Weekly,26.33,126.9,199.08,92.34,False,False,26-35,2023-08-05
+REC0255,65,55,Male,West,Non-Smoker,Daily,17.47,136.27,179.57,93.97,False,False,60+,2024-05-04
+REC0256,33,81,Male,East,Non-Smoker,Weekly,22.52,127.35,172.95,104.21,False,False,26-35,2024-06-02
+REC0257,50,80,Male,East,Non-Smoker,Never,24.72,138.21,222.12,94.78,False,False,46-60,2023-10-05
+REC0258,26,79,Female,North,Non-Smoker,Rarely,24.49,106.98,195.24,83.99,False,False,26-35,2024-12-22
+REC0259,23,63,Female,North,Former Smoker,Rarely,17.82,141.7,201.27,104.36,False,True,18-25,2023-06-18
+REC0260,33,64,Male,North,Non-Smoker,Daily,25.6,122.11,169.88,79.09,False,False,26-35,2023-11-26
+REC0261,46,62,Female,South,Non-Smoker,Weekly,20.81,138.14,225.68,108.06,False,False,46-60,2024-10-11
+REC0262,20,91,Female,North,Former Smoker,Rarely,25.43,98.41,228.73,94.42,False,False,18-25,2024-03-16
+REC0263,37,85,Male,East,Smoker,Weekly,34.66,122.71,193.73,117.42,False,False,36-45,2024-01-26
+REC0264,53,93,Male,North,Former Smoker,Weekly,29.35,122.18,238.04,124.73,False,False,46-60,2024-05-10
+REC0265,36,58,Male,East,Smoker,Daily,19.28,110.71,196.88,124.72,False,False,36-45,2024-01-16
+REC0266,43,59,Female,West,Former Smoker,Rarely,19.61,124.7,223.39,107.95,False,False,36-45,2023-11-02
+REC0267,20,75,Female,South,Former Smoker,Daily,23.7,143.09,151.31,110.87,False,True,18-25,2024-11-03
+REC0268,36,45,Male,West,Non-Smoker,Daily,12.84,109.56,210.6,91.93,False,False,36-45,2024-05-27
+REC0269,37,97,Male,West,Smoker,Rarely,29.51,134.43,191.86,116.94,False,False,36-45,2023-07-07
+REC0270,49,98,Male,East,Non-Smoker,Rarely,42.28,103.09,204.67,119.76,False,False,46-60,2024-05-30
+REC0271,24,98,Female,West,Smoker,Never,28.91,151.64,203.32,60.82,False,True,18-25,2024-10-05
+REC0272,69,47,Female,East,Former Smoker,Never,18.59,131.77,203.77,109.46,False,False,60+,2024-03-02
+REC0273,58,60,Female,North,Former Smoker,Weekly,22.02,145.88,218.47,134.2,True,True,46-60,2024-05-16
+REC0274,50,67,Female,North,Smoker,Rarely,23.61,130.08,183.04,91.09,False,False,46-60,2024-12-30
+REC0275,57,55,Male,East,Non-Smoker,Never,19.2,125.86,217.07,85.64,False,False,46-60,2023-09-17
+REC0276,56,56,Male,North,Non-Smoker,Weekly,19.98,131.89,236.98,89.5,False,False,46-60,2024-05-27
+REC0277,35,54,Male,South,Non-Smoker,Weekly,15.36,117.95,157.7,62.38,False,False,26-35,2023-03-12
+REC0278,57,76,Male,West,Non-Smoker,Weekly,23.92,95.73,176.58,103.15,False,False,46-60,2024-04-22
+REC0279,18,60,Female,South,Former Smoker,Never,19.54,126.71,177.84,100.75,False,False,nan,2023-06-27
+REC0280,28,52,Female,West,Former Smoker,Rarely,22.51,108.67,167.24,104.93,False,False,26-35,2024-04-01
+REC0281,45,82,Male,North,Former Smoker,Daily,23.66,103.48,185.76,110.4,False,False,36-45,2023-07-08
+REC0282,42,56,Male,South,Former Smoker,Weekly,16.12,129.54,230.99,80.05,False,False,36-45,2023-10-18
+REC0283,67,68,Female,North,Former Smoker,Never,20.71,115.81,243.43,106.83,False,False,60+,2024-06-03
+REC0284,40,72,Male,West,Non-Smoker,Never,31.88,135.42,203.19,111.08,False,False,36-45,2023-10-19
+REC0285,48,97,Female,East,Non-Smoker,Daily,41.82,108.17,190.27,87.79,False,False,46-60,2024-09-26
+REC0286,47,52,Male,East,Non-Smoker,Daily,20.57,112.94,224.09,110.5,False,False,46-60,2023-10-10
+REC0287,59,72,Male,South,Non-Smoker,Never,29.87,137.25,129.08,102.02,False,False,46-60,2024-06-27
+REC0288,52,80,Male,North,Former Smoker,Rarely,29.05,124.2,168.34,84.22,False,False,46-60,2024-01-12
+REC0289,24,70,Male,North,Former Smoker,Daily,20.04,97.84,130.35,107.07,False,False,18-25,2024-10-19
+REC0290,33,52,Male,South,Former Smoker,Never,18.23,123.87,168.03,92.73,False,False,26-35,2023-06-05
+REC0291,43,94,Male,East,Smoker,Daily,41.48,142.22,176.99,117.43,False,True,36-45,2024-05-22
+REC0292,65,72,Male,West,Non-Smoker,Rarely,27.67,112.82,244.33,94.02,False,False,60+,2024-02-17
+REC0293,69,72,Female,South,Non-Smoker,Weekly,31.25,128.97,117.17,67.76,False,False,60+,2024-06-11
+REC0294,66,81,Female,West,Former Smoker,Daily,35.31,107.26,187.5,106.67,False,False,60+,2023-12-21
+REC0295,19,85,Female,East,Non-Smoker,Rarely,32.78,117.95,218.59,105.74,False,False,18-25,2024-07-12
+REC0296,18,80,Female,North,Non-Smoker,Never,30.85,136.35,212.32,72.97,False,False,nan,2023-07-06
+REC0297,65,71,Female,East,Former Smoker,Daily,21.56,123.29,243.85,118.76,False,False,60+,2023-01-31
+REC0298,29,98,Male,South,Smoker,Daily,27.44,139.34,204.83,117.46,False,False,26-35,2023-09-17
+REC0299,22,61,Male,North,Smoker,Never,22.45,126.38,211.23,78.25,False,False,18-25,2024-02-25
+REC0300,54,53,Female,South,Smoker,Weekly,18.97,153.28,144.84,83.51,False,True,46-60,2024-06-12
+REC0301,49,77,Male,South,Former Smoker,Never,22.79,96.53,170.35,96.45,False,False,46-60,2024-07-04
+REC0302,26,97,Female,East,Non-Smoker,Daily,37.55,116.74,146.52,81.03,False,False,26-35,2023-10-31
+REC0303,58,64,Female,South,Former Smoker,Never,26.21,103.73,217.18,116.01,False,False,46-60,2023-02-08
+REC0304,52,57,Male,East,Former Smoker,Rarely,16.81,104.76,210.46,103.72,False,False,46-60,2024-05-03
+REC0305,36,72,Male,North,Non-Smoker,Never,31.22,104.89,209.41,72.66,False,False,36-45,2024-10-05
+REC0306,65,92,Male,East,Smoker,Daily,30.11,122.52,173.56,79.44,False,False,60+,2024-06-25
+REC0307,33,73,Female,North,Smoker,Never,24.54,123.39,170.81,129.69,True,False,26-35,2024-10-31
+REC0308,20,57,Male,East,Former Smoker,Weekly,21.23,126.41,206.28,138.39,True,False,18-25,2023-10-05
+REC0309,37,90,Female,West,Smoker,Never,34.04,103.15,179.92,113.47,False,False,36-45,2023-07-22
+REC0310,41,79,Female,West,Former Smoker,Weekly,24.15,115.14,169.39,94.72,False,False,36-45,2023-03-07
+REC0311,50,50,Female,South,Former Smoker,Rarely,21.23,105.54,184.75,89.0,False,False,46-60,2023-04-18
+REC0312,41,62,Male,East,Non-Smoker,Weekly,24.38,134.04,180.18,113.74,False,False,36-45,2023-09-25
+REC0313,69,95,Male,East,Non-Smoker,Never,29.55,106.95,174.0,101.9,False,False,60+,2023-08-10
+REC0314,28,49,Female,North,Non-Smoker,Daily,16.58,116.79,163.23,59.75,False,False,26-35,2024-06-13
+REC0315,66,91,Male,South,Former Smoker,Weekly,37.82,128.4,213.46,125.8,False,False,60+,2023-03-31
+REC0316,25,69,Male,East,Non-Smoker,Rarely,20.1,110.77,246.68,133.65,True,False,18-25,2024-11-23
+REC0317,53,46,Male,South,Smoker,Weekly,16.75,130.41,198.83,118.43,False,False,46-60,2023-09-12
+REC0318,55,54,Female,West,Smoker,Weekly,16.1,143.94,206.67,72.71,False,True,46-60,2024-03-30
+REC0319,57,74,Female,East,Former Smoker,Weekly,22.46,122.85,216.09,84.08,False,False,46-60,2023-09-10
+REC0320,37,94,Male,East,Former Smoker,Rarely,30.7,133.52,211.0,53.56,False,False,36-45,2023-09-14
+REC0321,52,89,Female,South,Non-Smoker,Never,30.88,88.9,174.59,139.9,True,False,46-60,2024-01-18
+REC0322,65,49,Male,East,Former Smoker,Weekly,13.69,113.56,251.6,91.08,False,False,60+,2024-03-17
+REC0323,42,99,Male,South,Former Smoker,Weekly,40.79,122.77,177.28,158.33,True,False,36-45,2024-08-21
+REC0324,52,77,Male,East,Smoker,Daily,24.03,104.21,219.44,148.88,True,False,46-60,2023-03-31
+REC0325,42,98,Male,North,Smoker,Rarely,39.43,123.11,215.91,77.41,False,False,36-45,2024-01-25
+REC0326,46,45,Female,South,Non-Smoker,Weekly,16.83,135.9,141.25,82.29,False,False,46-60,2024-08-04
+REC0327,35,62,Female,East,Former Smoker,Rarely,23.52,91.81,189.23,111.65,False,False,26-35,2023-02-13
+REC0328,63,76,Female,West,Former Smoker,Weekly,21.53,102.16,201.7,56.14,False,False,60+,2024-12-12
+REC0329,35,91,Male,East,Smoker,Never,25.56,122.77,203.99,89.04,False,False,26-35,2024-10-25
+REC0330,19,93,Male,West,Former Smoker,Never,37.58,126.91,209.04,86.55,False,False,18-25,2024-08-20
+REC0331,52,55,Male,West,Smoker,Weekly,24.16,131.07,222.73,146.28,True,False,46-60,2023-01-19
+REC0332,33,65,Female,North,Non-Smoker,Never,20.33,121.66,199.77,104.03,False,False,26-35,2023-04-11
+REC0333,58,70,Male,South,Smoker,Weekly,25.18,126.92,210.64,92.88,False,False,46-60,2024-08-29
+REC0334,53,69,Female,East,Former Smoker,Never,29.26,133.55,198.65,84.21,False,False,46-60,2023-12-23
+REC0335,50,66,Female,North,Non-Smoker,Daily,20.98,113.78,169.48,122.35,False,False,46-60,2024-06-25
+REC0336,21,71,Female,East,Smoker,Daily,24.05,110.87,200.97,87.58,False,False,18-25,2023-02-02
+REC0337,50,93,Female,West,Smoker,Daily,25.97,117.47,222.47,98.74,False,False,46-60,2023-08-17
+REC0338,31,57,Female,South,Non-Smoker,Rarely,22.52,122.99,233.26,84.02,False,False,26-35,2024-06-07
+REC0339,38,77,Female,East,Non-Smoker,Rarely,27.89,110.13,216.12,62.06,False,False,36-45,2024-09-21
+REC0340,65,78,Male,East,Smoker,Daily,26.46,114.09,240.03,75.1,False,False,60+,2023-06-04
+REC0341,37,85,Male,West,Former Smoker,Rarely,25.76,125.97,212.57,87.45,False,False,36-45,2024-02-27
+REC0342,25,79,Female,East,Smoker,Never,26.72,122.37,225.92,93.42,False,False,18-25,2023-09-03
+REC0343,24,45,Female,East,Non-Smoker,Weekly,14.78,117.22,228.12,94.51,False,False,18-25,2024-02-09
+REC0344,20,65,Male,West,Smoker,Weekly,25.7,93.88,193.3,97.78,False,False,18-25,2024-06-24
+REC0345,34,92,Female,North,Non-Smoker,Weekly,27.21,119.95,221.78,87.78,False,False,26-35,2023-06-10
+REC0346,50,99,Female,West,Non-Smoker,Daily,35.44,105.45,171.78,133.73,True,False,46-60,2024-12-02
+REC0347,65,50,Male,North,Former Smoker,Rarely,20.64,134.75,210.49,123.7,False,False,60+,2023-04-27
+REC0348,29,72,Female,South,Non-Smoker,Never,23.09,115.37,217.31,96.62,False,False,26-35,2023-09-28
+REC0349,68,61,Female,North,Non-Smoker,Never,24.24,105.06,231.53,106.36,False,False,60+,2024-11-22
+REC0350,39,49,Female,North,Former Smoker,Daily,20.69,119.08,224.62,90.7,False,False,36-45,2024-05-01
+REC0351,39,75,Male,South,Non-Smoker,Never,22.04,139.06,231.92,28.91,False,False,36-45,2023-06-21
+REC0352,63,49,Male,North,Former Smoker,Never,17.28,129.46,197.02,100.51,False,False,60+,2023-10-01
+REC0353,47,82,Male,West,Former Smoker,Never,25.32,123.3,189.64,107.64,False,False,46-60,2023-09-16
+REC0354,55,47,Female,North,Non-Smoker,Never,17.99,100.11,191.75,59.68,False,False,46-60,2023-05-15
+REC0355,55,97,Female,South,Non-Smoker,Rarely,29.45,144.32,207.99,112.49,False,True,46-60,2024-11-13
+REC0356,62,67,Male,West,Smoker,Never,28.08,110.68,145.74,92.99,False,False,60+,2024-12-22
+REC0357,68,81,Female,South,Former Smoker,Weekly,30.03,134.01,239.95,108.45,False,False,60+,2024-02-26
+REC0358,25,97,Female,South,Smoker,Daily,27.12,115.12,201.32,93.74,False,False,18-25,2024-02-25
+REC0359,44,81,Female,East,Non-Smoker,Rarely,24.52,132.56,187.55,131.27,True,False,36-45,2023-07-05
+REC0360,44,54,Female,East,Smoker,Never,18.71,139.6,124.11,105.66,False,False,36-45,2023-12-30
+REC0361,51,54,Female,South,Former Smoker,Rarely,20.18,129.72,198.9,125.06,False,False,46-60,2024-08-29
+REC0362,38,63,Male,South,Smoker,Never,18.43,131.34,194.05,127.12,True,False,36-45,2024-01-13
+REC0363,47,61,Female,South,Former Smoker,Weekly,20.67,118.52,173.09,72.01,False,False,46-60,2024-06-06
+REC0364,50,65,Male,East,Non-Smoker,Daily,19.99,113.49,179.81,81.52,False,False,46-60,2024-08-02
+REC0365,45,58,Female,East,Non-Smoker,Never,17.87,122.07,199.2,111.29,False,False,36-45,2024-12-22
+REC0366,64,53,Male,North,Former Smoker,Never,23.33,114.9,182.35,90.86,False,False,60+,2023-07-15
+REC0367,50,90,Female,North,Non-Smoker,Never,37.44,157.01,217.16,94.03,False,True,46-60,2023-04-08
+REC0368,22,45,Male,South,Non-Smoker,Never,14.46,105.11,177.54,132.16,True,False,18-25,2024-08-27
+REC0369,65,95,Female,West,Non-Smoker,Daily,38.81,135.03,204.64,92.24,False,False,60+,2023-01-22
+REC0370,36,89,Male,West,Non-Smoker,Daily,34.67,127.76,235.4,75.78,False,False,36-45,2024-03-25
+REC0371,21,57,Female,East,Former Smoker,Weekly,16.15,123.45,198.9,79.15,False,False,18-25,2023-06-21
+REC0372,52,48,Male,East,Smoker,Daily,16.15,142.2,210.68,154.56,True,True,46-60,2024-01-18
+REC0373,66,45,Female,East,Smoker,Never,13.88,124.48,208.78,95.54,False,False,60+,2023-05-14
+REC0374,34,93,Male,South,Non-Smoker,Weekly,31.32,110.48,200.24,65.89,False,False,26-35,2024-03-01
+REC0375,61,84,Male,West,Smoker,Weekly,28.36,124.38,197.99,55.76,False,False,60+,2023-01-25
+REC0376,45,76,Female,North,Smoker,Weekly,32.14,117.25,182.86,84.38,False,False,36-45,2024-05-17
+REC0377,47,78,Female,South,Non-Smoker,Never,29.09,127.55,204.53,95.09,False,False,46-60,2023-07-04
+REC0378,46,72,Male,North,Non-Smoker,Rarely,27.67,132.2,191.5,123.73,False,False,46-60,2023-03-26
+REC0379,63,75,Female,North,Smoker,Never,27.34,107.11,246.38,121.31,False,False,60+,2024-07-20
+REC0380,23,52,Male,South,Former Smoker,Daily,15.71,137.93,224.33,99.84,False,False,18-25,2023-05-24
+REC0381,52,83,Male,North,Non-Smoker,Daily,30.53,116.18,156.42,88.65,False,False,46-60,2024-11-09
+REC0382,58,70,Male,West,Former Smoker,Never,24.78,126.65,158.09,108.49,False,False,46-60,2024-02-16
+REC0383,54,78,Female,North,Smoker,Never,28.34,129.26,196.09,56.28,False,False,46-60,2023-08-12
+REC0384,41,98,Male,West,Non-Smoker,Weekly,41.46,125.51,188.14,149.53,True,False,36-45,2023-08-08
+REC0385,46,98,Male,West,Former Smoker,Never,34.87,118.36,194.5,116.35,False,False,46-60,2023-06-28
+REC0386,66,47,Female,West,Non-Smoker,Weekly,18.87,112.67,219.53,121.67,False,False,60+,2024-09-22
+REC0387,63,94,Female,East,Smoker,Daily,37.91,115.97,209.47,73.15,False,False,60+,2024-03-08
+REC0388,48,56,Female,North,Former Smoker,Weekly,23.69,143.48,209.17,132.07,True,True,46-60,2023-09-22
+REC0389,52,45,Female,South,Smoker,Never,16.68,107.01,243.39,88.5,False,False,46-60,2024-03-04
+REC0390,50,98,Male,South,Smoker,Daily,30.15,109.21,158.33,76.19,False,False,46-60,2024-10-23
+REC0391,69,88,Male,North,Non-Smoker,Rarely,33.93,108.55,203.12,99.02,False,False,60+,2024-02-20
+REC0392,38,49,Male,East,Former Smoker,Weekly,18.56,122.04,182.63,98.44,False,False,36-45,2024-03-28
+REC0393,49,74,Male,East,Smoker,Daily,23.97,97.13,243.06,73.04,False,False,46-60,2024-12-27
+REC0394,40,74,Female,West,Smoker,Weekly,29.71,99.7,133.72,77.63,False,False,36-45,2023-07-16
+REC0395,50,61,Male,North,Former Smoker,Daily,17.66,116.09,135.04,75.67,False,False,46-60,2024-07-07
+REC0396,20,92,Male,North,Smoker,Daily,31.53,100.68,209.14,75.91,False,False,18-25,2023-02-22
+REC0397,35,91,Female,South,Smoker,Weekly,32.28,101.91,233.79,90.3,False,False,26-35,2024-04-24
+REC0398,42,67,Male,North,Former Smoker,Rarely,22.57,100.8,223.2,65.28,False,False,36-45,2024-03-18
+REC0399,59,59,Male,East,Former Smoker,Daily,24.05,107.3,175.97,82.72,False,False,46-60,2023-11-26
+REC0400,48,81,Male,North,Former Smoker,Daily,26.59,130.97,245.19,126.13,True,False,46-60,2023-09-08
+REC0401,20,65,Male,South,Former Smoker,Daily,24.01,134.34,163.06,120.58,False,False,18-25,2023-05-03
+REC0402,57,58,Male,West,Non-Smoker,Rarely,16.79,148.79,239.22,73.75,False,True,46-60,2024-01-22
+REC0403,63,46,Male,South,Former Smoker,Rarely,18.72,148.24,167.02,123.96,False,True,60+,2023-12-05
+REC0404,41,55,Female,South,Non-Smoker,Never,18.97,131.79,189.45,50.84,False,False,36-45,2023-12-14
+REC0405,67,95,Female,West,Non-Smoker,Weekly,31.41,135.42,219.18,160.73,True,False,60+,2023-01-29
+REC0406,49,83,Male,South,Non-Smoker,Rarely,36.24,121.97,156.01,132.51,True,False,46-60,2023-02-04
+REC0407,64,82,Male,South,Smoker,Weekly,30.29,127.8,244.07,86.01,False,False,60+,2024-06-01
+REC0408,39,78,Female,North,Non-Smoker,Never,24.26,149.15,189.26,109.56,False,True,36-45,2024-01-31
+REC0409,40,82,Male,North,Non-Smoker,Weekly,24.54,125.57,204.12,64.98,False,False,36-45,2024-09-14
+REC0410,19,94,Male,West,Smoker,Rarely,35.59,137.3,234.87,101.51,False,False,18-25,2023-10-21
+REC0411,44,78,Male,North,Smoker,Weekly,23.56,105.98,176.21,95.41,False,False,36-45,2024-08-11
+REC0412,59,62,Female,North,Smoker,Rarely,17.41,110.01,231.82,79.13,False,False,46-60,2023-12-15
+REC0413,19,74,Male,South,Former Smoker,Weekly,21.79,124.68,249.22,88.29,False,False,18-25,2023-05-27
+REC0414,43,59,Female,East,Smoker,Rarely,24.65,122.25,180.33,85.83,False,False,36-45,2023-03-08
+REC0415,34,71,Male,North,Smoker,Rarely,22.01,110.7,241.08,71.71,False,False,26-35,2024-06-03
+REC0416,57,95,Female,East,Non-Smoker,Weekly,35.85,156.11,147.18,78.55,False,True,46-60,2023-05-02
+REC0417,50,78,Female,North,Smoker,Never,21.71,122.59,211.69,63.95,False,False,46-60,2023-12-06
+REC0418,26,96,Male,North,Former Smoker,Daily,33.45,113.36,163.14,121.43,False,False,26-35,2023-06-24
+REC0419,60,82,Female,West,Smoker,Never,34.18,122.27,228.28,76.7,False,False,46-60,2024-11-21
+REC0420,65,77,Male,West,Former Smoker,Weekly,24.03,120.38,225.81,69.45,False,False,60+,2024-08-19
+REC0421,56,68,Female,West,Smoker,Never,25.62,122.82,262.32,121.04,False,False,46-60,2024-03-26
+REC0422,46,59,Male,East,Smoker,Rarely,16.36,96.09,242.64,109.24,False,False,46-60,2024-07-10
+REC0423,59,74,Male,South,Smoker,Daily,20.67,139.38,195.03,120.11,False,False,46-60,2023-05-16
+REC0424,43,99,Female,North,Smoker,Weekly,31.87,140.23,167.55,122.9,False,True,36-45,2023-01-16
+REC0425,52,86,Male,North,Former Smoker,Weekly,35.71,142.05,216.97,148.44,True,True,46-60,2023-11-29
+REC0426,67,95,Male,North,Former Smoker,Weekly,30.16,124.88,198.18,96.1,False,False,60+,2023-07-14
+REC0427,42,61,Female,East,Non-Smoker,Daily,25.81,129.94,246.53,63.56,False,False,36-45,2024-05-10
+REC0428,41,49,Male,West,Former Smoker,Rarely,21.44,107.01,135.01,106.78,False,False,36-45,2023-01-09
+REC0429,30,73,Male,South,Smoker,Weekly,21.82,132.49,265.64,83.27,False,False,26-35,2023-11-30
+REC0430,24,48,Female,East,Non-Smoker,Never,19.13,123.78,215.96,76.06,False,False,18-25,2023-11-29
+REC0431,53,54,Female,West,Non-Smoker,Weekly,19.8,113.09,175.61,102.5,False,False,46-60,2023-11-23
+REC0432,62,61,Male,East,Non-Smoker,Weekly,17.09,132.97,222.02,121.64,False,False,60+,2023-01-15
+REC0433,37,54,Male,South,Smoker,Weekly,20.21,133.55,238.92,79.1,False,False,36-45,2024-09-05
+REC0434,18,61,Female,West,Former Smoker,Weekly,23.28,120.91,203.43,131.86,True,False,nan,2023-08-14
+REC0435,25,64,Female,East,Smoker,Rarely,18.36,126.58,147.05,75.26,False,False,18-25,2024-02-29
+REC0436,63,68,Male,South,Non-Smoker,Never,28.51,104.52,191.18,93.9,False,False,60+,2024-02-12
+REC0437,33,49,Female,North,Smoker,Rarely,15.06,138.65,231.18,109.66,False,False,26-35,2023-04-23
+REC0438,31,78,Male,South,Smoker,Never,21.72,106.52,214.9,90.3,False,False,26-35,2024-03-03
+REC0439,29,50,Male,North,Former Smoker,Weekly,14.44,109.42,195.3,55.6,False,False,26-35,2023-01-01
+REC0440,68,97,Male,East,Former Smoker,Daily,31.29,120.93,239.25,123.19,False,False,60+,2023-09-23
+REC0441,40,46,Male,West,Non-Smoker,Rarely,17.41,136.72,222.18,84.41,False,False,36-45,2024-05-05
+REC0442,32,57,Male,West,Smoker,Daily,22.22,136.71,224.49,118.62,False,False,26-35,2023-07-27
+REC0443,45,87,Female,East,Smoker,Rarely,26.04,119.93,187.68,68.4,False,False,36-45,2024-09-13
+REC0444,51,87,Female,West,Former Smoker,Weekly,25.37,131.6,184.78,72.66,False,False,46-60,2024-12-12
+REC0445,19,92,Female,West,Smoker,Rarely,31.46,94.66,149.0,121.56,False,False,18-25,2024-01-04
+REC0446,49,55,Female,North,Smoker,Weekly,21.55,109.21,192.22,108.51,False,False,46-60,2023-11-02
+REC0447,40,95,Male,East,Smoker,Rarely,39.79,109.52,228.06,89.04,False,False,36-45,2023-01-12
+REC0448,39,91,Male,South,Former Smoker,Weekly,38.63,138.78,193.88,108.88,False,False,36-45,2023-12-11
+REC0449,68,67,Male,North,Non-Smoker,Weekly,20.97,129.82,213.37,76.15,False,False,60+,2024-04-09
+REC0450,42,99,Male,East,Non-Smoker,Never,35.58,122.77,233.34,102.76,False,False,36-45,2024-11-30
+REC0451,39,60,Female,North,Smoker,Weekly,17.3,124.23,211.18,103.21,False,False,36-45,2024-10-27
+REC0452,39,75,Male,South,Non-Smoker,Never,23.25,143.53,214.12,90.66,False,True,36-45,2024-05-08
+REC0453,66,55,Male,South,Former Smoker,Weekly,22.13,117.45,159.27,79.12,False,False,60+,2024-01-03
+REC0454,69,98,Female,East,Former Smoker,Daily,32.16,100.29,190.32,101.76,False,False,60+,2024-02-24
+REC0455,59,60,Female,South,Non-Smoker,Weekly,21.41,136.31,251.8,98.63,False,False,46-60,2023-06-20
+REC0456,23,52,Female,North,Non-Smoker,Daily,17.36,122.73,203.11,88.35,False,False,18-25,2023-05-14
+REC0457,32,48,Female,South,Smoker,Daily,14.89,134.31,256.9,74.15,False,False,26-35,2024-03-02
+REC0458,60,84,Male,North,Non-Smoker,Weekly,25.29,119.33,178.31,100.31,False,False,46-60,2023-01-25
+REC0459,54,48,Male,North,Smoker,Daily,14.22,107.42,207.02,88.42,False,False,46-60,2024-06-13
+REC0460,50,69,Female,South,Smoker,Never,26.9,126.04,188.52,74.13,False,False,46-60,2023-07-09
+REC0461,25,47,Male,East,Former Smoker,Rarely,20.55,120.15,217.76,101.09,False,False,18-25,2023-05-21
+REC0462,61,76,Male,West,Former Smoker,Weekly,23.57,122.77,226.85,140.21,True,False,60+,2024-07-08
+REC0463,61,47,Male,South,Former Smoker,Daily,19.75,144.25,218.07,90.83,False,True,60+,2024-10-19
+REC0464,22,71,Female,North,Former Smoker,Weekly,26.86,103.52,231.26,137.44,True,False,18-25,2023-11-11
+REC0465,56,73,Male,North,Non-Smoker,Never,32.38,124.29,199.6,152.86,True,False,46-60,2024-03-19
+REC0466,21,76,Female,South,Former Smoker,Weekly,24.19,107.72,194.28,76.16,False,False,18-25,2023-11-15
+REC0467,23,94,Male,East,Non-Smoker,Weekly,38.29,81.14,147.25,100.23,False,False,18-25,2024-03-16
+REC0468,62,95,Male,East,Former Smoker,Daily,30.6,119.27,219.15,152.59,True,False,60+,2023-04-02
+REC0469,49,63,Male,North,Non-Smoker,Never,17.51,120.47,205.17,96.97,False,False,46-60,2023-06-28
+REC0470,69,65,Female,North,Smoker,Rarely,27.8,129.35,197.96,100.92,False,False,60+,2023-02-25
+REC0471,47,49,Male,East,Non-Smoker,Rarely,20.91,116.74,194.28,58.25,False,False,46-60,2023-06-04
+REC0472,64,62,Female,West,Non-Smoker,Daily,23.16,97.66,198.89,86.71,False,False,60+,2024-11-02
+REC0473,52,72,Female,South,Former Smoker,Weekly,21.12,107.66,192.91,113.89,False,False,46-60,2023-04-21
+REC0474,57,86,Female,North,Non-Smoker,Daily,34.18,139.75,184.16,160.73,True,False,46-60,2023-05-17
+REC0475,69,66,Male,North,Smoker,Daily,24.42,107.45,207.19,95.1,False,False,60+,2023-08-20
+REC0476,33,65,Male,East,Smoker,Daily,27.86,143.75,214.52,58.43,False,True,26-35,2024-04-12
+REC0477,30,50,Male,South,Former Smoker,Weekly,15.34,135.75,176.88,64.87,False,False,26-35,2024-04-25
+REC0478,67,45,Male,East,Smoker,Never,16.27,115.23,187.98,99.11,False,False,60+,2023-03-09
+REC0479,59,49,Female,South,Non-Smoker,Daily,15.06,109.06,193.86,129.43,True,False,46-60,2023-09-06
+REC0480,47,85,Female,South,Smoker,Weekly,24.53,135.72,200.14,115.93,False,False,46-60,2023-11-19
+REC0481,36,56,Female,South,Former Smoker,Never,22.06,116.39,196.15,111.51,False,False,36-45,2024-06-01
+REC0482,34,70,Male,North,Non-Smoker,Daily,21.06,96.82,219.79,132.73,True,False,26-35,2024-03-07
+REC0483,36,90,Female,West,Former Smoker,Rarely,38.77,128.43,150.43,81.99,False,False,36-45,2024-05-01
+REC0484,45,78,Male,East,Non-Smoker,Never,22.56,126.26,155.75,100.48,False,False,36-45,2024-08-28
+REC0485,43,93,Female,West,Smoker,Daily,30.01,137.07,205.81,86.99,False,False,36-45,2024-03-04
+REC0486,54,58,Male,East,Former Smoker,Never,16.95,125.24,181.92,93.21,False,False,46-60,2023-09-26
+REC0487,43,70,Male,South,Former Smoker,Never,31.11,111.76,226.53,74.84,False,False,36-45,2024-12-09
+REC0488,40,89,Female,North,Non-Smoker,Never,36.22,139.05,235.09,91.4,False,False,36-45,2024-06-20
+REC0489,26,71,Female,West,Former Smoker,Never,25.89,140.5,207.01,99.31,False,True,26-35,2023-05-28
+REC0490,29,53,Female,North,Non-Smoker,Never,19.42,123.5,167.84,90.71,False,False,26-35,2023-04-28
+REC0491,18,70,Female,East,Non-Smoker,Never,27.66,120.9,231.64,95.97,False,False,nan,2024-01-02
+REC0492,18,91,Male,North,Non-Smoker,Daily,33.32,100.15,205.97,110.13,False,False,nan,2023-03-07
+REC0493,64,66,Female,North,Non-Smoker,Rarely,27.42,110.89,155.39,130.97,True,False,60+,2024-01-05
+REC0494,51,91,Female,West,Smoker,Weekly,32.82,131.41,158.04,132.78,True,False,46-60,2023-06-24
+REC0495,49,74,Female,South,Non-Smoker,Never,22.32,111.64,245.51,119.04,False,False,46-60,2024-08-10
+REC0496,65,87,Male,North,Former Smoker,Weekly,30.4,98.15,240.53,68.5,False,False,60+,2024-05-09
+REC0497,42,92,Male,South,Smoker,Daily,40.5,172.44,124.49,90.99,False,True,36-45,2023-04-24
+REC0498,57,61,Female,East,Former Smoker,Never,21.91,98.05,159.27,93.14,False,False,46-60,2023-04-21
+REC0499,62,70,Male,North,Smoker,Rarely,30.67,153.85,234.23,83.57,False,True,60+,2024-03-14
+REC0500,18,80,Female,West,Non-Smoker,Weekly,22.48,115.39,199.45,108.56,False,False,nan,2024-12-15
